@@ -1,0 +1,35 @@
+{
+  "Installed-Glide-32-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 24
+  },
+  "Installed-Snap-32-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 28
+  },
+  "Installed-Lead-32-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 26
+  },
+  "Installed-Tail-32-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 26
+  },
+  "Installed-Twin-32-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 28
+  },
+  "Installed-Hero-32-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 22
+  },
+  "Installed-Glide-20-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 16
+  },
+  "Installed-Glide-40-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 30
+  },
+  "Installed-Glide-48-60fps": {
+    "actual_source_marker_exact_nonblended_frames": 36
+  },
+  "Installed-Snap-20-30fps": {
+    "actual_source_marker_exact_nonblended_frames": 18
+  },
+  "Installed-Hero-32-30fps": {
+    "actual_source_marker_exact_nonblended_frames": 22
+  }
+}

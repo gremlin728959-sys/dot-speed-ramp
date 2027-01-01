@@ -1,0 +1,26 @@
+c364468a95f4032a2db690df1c1ebc79ffa5a8bbe770e23e9a909d400c90ff29  ./.gitignore
+a8c55314220698766eb872744c29d7da507aaf09b2dc28833472f737699ab09d  ./CHANGELOG.md
+2fb5df208004520656a7adb33952dc6e4438dce649d04a6570f10843a5caaf80  ./LICENSE
+1f942285810e6514e886fb2a4f3382634420b5fc238efec3297486d7723b842e  ./README.md
+f6b99dbf5e2c5c570211e9318588d9fe86092f130c4fc82c7b3661d3b9b3daba  ./README.ru.md
+d27adaf01ef18debdee06b8eea33e626ade811c9c79188dfa544124ee47c54d0  ./Transitions/Dot Speed Ramp/Dot Speed Ramp - Glide.setting
+742be26e67c42d0d19d89ace1b904d3d9e7e04e88d6c7ca3a23c558c481e7045  ./Transitions/Dot Speed Ramp/Dot Speed Ramp - Hero.setting
+c7e953081ae064777f12955bb7bea51a66e98c0ec177e88c90415f45e70a9a62  ./Transitions/Dot Speed Ramp/Dot Speed Ramp - Lead.setting
+5cce90705b623f9c766082ebcb4a9ea4ce54fdd0f0c80d1833b68dbc018fb2e4  ./Transitions/Dot Speed Ramp/Dot Speed Ramp - Snap.setting
+9d843f6558b80f1cedf08b136410013b439e9723e110cfb797c9f97550387ccd  ./Transitions/Dot Speed Ramp/Dot Speed Ramp - Tail.setting
+a0bbde854a92fa45ac51de465929f9b644e842ca7077101ea7225265b1191be9  ./Transitions/Dot Speed Ramp/Dot Speed Ramp - Twin.setting
+743d3cfd5931ca56abb53df8e73430afa572954e2808f9912aea0785c5e0c850  ./docs/BUILD.md
+7d5d09aacff0217520c631e5b58bfadc44283caf317313a4b30c431e5e92fa52  ./docs/PROVENANCE.md
+182cbce914cce8dde8e47c3e4349cb5d0eba6719105a09d10316fdea473da6f1  ./docs/VALIDATION.md
+a108273515dbb5f840297f3c5b4986430a2dbbe7834ebfd2eb36aa153151472b  ./docs/pack-export-verification.json
+b23e9ef36f79a265e4d642f647f07d03e4d0472368b1ba2f512bd6d39fa5a288  ./docs/pack-native-qa.json
+c19e29eebf1448e04737e984e89da66dbbe40a2da9973c881f9751e211f376c5  ./docs/pack-source-marker-qa.json
+4d830c9f1711219c6e114b9fc27d3ae0805341cd28ac3c1a86cf7da9e2b45bda  ./docs/ui-drag-drop-qa.json
+de8f773b94f81155425a9b0fb86aa99b1fb0008027cca6bf284fae7b1ee0183a  ./media/curves.svg
+a3c6d7952a3d7024182e2ea93efdb3d5ad5e895daf10754f6dd79e9d590f3388  ./media/demo-contact.jpg
+e297a3cd4998586635b8373598c1590f3731faab813dffdb58c8754a50a4d161  ./media/demo.mp4
+fc8d76c74efdda14aac0d0fb7be928e98ee186a0513f6f2d3620572207a7e2ad  ./tools/check_release.py
+0b6596baf594930dee45af6d7272bab52a0e39c735df206238f969e9855f477e  ./tools/generate.py
+c723c7cc0593aa9073a5d5905894eae1e81908db8a3d8a676fbba48943373c1a  ./tools/make_demo_sources.py
+cd751fbb52235b7314f08b10352485a642725a9841c6c2435df13a2d48a9c1ac  ./tools/make_macros.py
+fe42c9639f656f6defb1a9bdd69800d66df7db9300af69b6a201c2481b670ac7  ./tools/verify_serialized.py

@@ -1,0 +1,14 @@
+{
+  "ui_drag_drop": true,
+  "ui_duration_resize_from": 90,
+  "to": 32,
+  "duration_verified": 32,
+  "timeline_frames": 240,
+  "comp_span": 31.0,
+  "visible_controls": {
+    "Strength": 1.0,
+    "BlendCenter": 0.5,
+    "BlendWidth": 0.12
+  },
+  "graph_expression_frames": 32
+}

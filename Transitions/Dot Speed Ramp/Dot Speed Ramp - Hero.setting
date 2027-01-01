@@ -1,0 +1,34 @@
+{
+ Tools = ordered() {
+  DotSpeedRampHero = MacroOperator {
+   Inputs = ordered() {
+    MainInput1 = InstanceInput { SourceOp = "DSR06CtlA", Source = "Input" },
+    MainInput2 = InstanceInput { SourceOp = "DSR06CtlB", Source = "Input" },
+    Strength = InstanceInput { SourceOp = "DSR06Ctl", Source = "NumberIn1", Name = "Strength", Default = 1, MIN = 0, MAX = 1 },
+    BlendCenter = InstanceInput { SourceOp = "DSR06Ctl", Source = "NumberIn2", Name = "Blend center", Default = 0.5, MIN = 0.2, MAX = 0.8 },
+    BlendWidth = InstanceInput { SourceOp = "DSR06Ctl", Source = "NumberIn3", Name = "Blend width", Default = 0.3, MIN = 0.05, MAX = 0.4 }
+   },
+   Outputs = { MainOutput1 = InstanceOutput { SourceOp = "DSR06CtlMix", Source = "Output" } },
+   ViewInfo = GroupInfo { Pos = { 0, 0 } },
+   Tools = ordered() {
+DSR06Ctl = Custom { Inputs = {NumberIn1 = Input { Value = 1 },
+NumberIn2 = Input { Value = 0.5 },
+NumberIn3 = Input { Value = 0.3 },
+NumberIn4 = Input { Expression = "min(1,max(0,(time-comp.GlobalStart)/max(1,comp.GlobalEnd-comp.GlobalStart)))" },
+NumberIn5 = Input { Expression = "max(0,comp.GlobalEnd-comp.GlobalStart)" },
+NumberIn6 = Input { Value = 0 },
+NumberIn7 = Input { Value = 0 },
+NameforNumber1 = Input { Value = "Strength" },
+NameforNumber2 = Input { Value = "Blend center" },
+NameforNumber3 = Input { Value = "Blend width" },
+NameforNumber4 = Input { Value = "Phase (internal)" },
+NameforNumber5 = Input { Value = "Span (internal)" },
+NameforNumber6 = Input { Value = "A calibration (internal)" },
+NameforNumber7 = Input { Value = "B calibration (internal)" }}, ViewInfo = OperatorInfo { Pos = { 0, -100 } } },
+DSR06CtlA = TimeStretcher { Inputs = { SourceTime = Input { Expression = "time+DSR06Ctl.NumberIn6+max(0,DSR06Ctl.NumberIn5)*16*(-0.3)*min(1,max(0,DSR06Ctl.NumberIn1))*(DSR06Ctl.NumberIn4)^2*(1-DSR06Ctl.NumberIn4)^2*(2*DSR06Ctl.NumberIn4-1)*(1+(0)*(2*DSR06Ctl.NumberIn4-1)+(0)*(2*DSR06Ctl.NumberIn4-1)^2)" }, InterpolateBetweenFrames = Input { Value = 0 } }, ViewInfo = OperatorInfo { Pos = { 0, 0 } } },
+DSR06CtlB = TimeStretcher { Inputs = { SourceTime = Input { Expression = "time+DSR06Ctl.NumberIn7+max(0,DSR06Ctl.NumberIn5)*16*(-0.3)*min(1,max(0,DSR06Ctl.NumberIn1))*(DSR06Ctl.NumberIn4)^2*(1-DSR06Ctl.NumberIn4)^2*(2*DSR06Ctl.NumberIn4-1)*(1+(0)*(2*DSR06Ctl.NumberIn4-1)+(0)*(2*DSR06Ctl.NumberIn4-1)^2)" }, InterpolateBetweenFrames = Input { Value = 0 } }, ViewInfo = OperatorInfo { Pos = { 0, 70 } } },
+DSR06CtlMix = Dissolve { Inputs = { Background = Input { SourceOp = "DSR06CtlA", Source = "Output" }, Foreground = Input { SourceOp = "DSR06CtlB", Source = "Output" }, Mix = Input { Expression = "min(1,max(0,(DSR06Ctl.NumberIn4-min(0.8,max(0.2,DSR06Ctl.NumberIn2))+0.5*min(0.4,max(0.05,DSR06Ctl.NumberIn3)))/min(0.4,max(0.05,DSR06Ctl.NumberIn3))))*min(1,max(0,(DSR06Ctl.NumberIn4-min(0.8,max(0.2,DSR06Ctl.NumberIn2))+0.5*min(0.4,max(0.05,DSR06Ctl.NumberIn3)))/min(0.4,max(0.05,DSR06Ctl.NumberIn3))))*(3-2*min(1,max(0,(DSR06Ctl.NumberIn4-min(0.8,max(0.2,DSR06Ctl.NumberIn2))+0.5*min(0.4,max(0.05,DSR06Ctl.NumberIn3)))/min(0.4,max(0.05,DSR06Ctl.NumberIn3)))))" } }, ViewInfo = OperatorInfo { Pos = { 130, 0 } } }
+   }
+  }
+ }
+}

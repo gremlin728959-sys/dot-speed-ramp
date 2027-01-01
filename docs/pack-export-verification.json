@@ -1,0 +1,68 @@
+{
+  "Installed-Glide-32-60fps": {
+    "frames": 240,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Snap-32-60fps": {
+    "frames": 240,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Lead-32-60fps": {
+    "frames": 240,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Tail-32-60fps": {
+    "frames": 240,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Twin-32-60fps": {
+    "frames": 240,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Hero-32-60fps": {
+    "frames": 240,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Glide-20-60fps": {
+    "frames": 20,
+    "fps": 60,
+    "pixel_validation": "all frame IDs/branches identical, H264 SSIM min 0.999194",
+    "no_audio": true
+  },
+  "Installed-Glide-40-60fps": {
+    "frames": 40,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Glide-48-60fps": {
+    "frames": 48,
+    "fps": 60,
+    "pixel_validation": "exact decoded framemd5 vs direct graph",
+    "no_audio": true
+  },
+  "Installed-Snap-20-30fps": {
+    "frames": 20,
+    "fps": 30,
+    "pixel_validation": "all frames decoded, non-black; 30fps host expressions checked",
+    "no_audio": true
+  },
+  "Installed-Hero-32-30fps": {
+    "frames": 32,
+    "fps": 30,
+    "pixel_validation": "all frames decoded, non-black; 30fps host expressions checked",
+    "no_audio": true
+  }
+}

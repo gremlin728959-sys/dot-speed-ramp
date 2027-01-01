@@ -1,0 +1,8 @@
+# Provenance and third-party material
+
+- The six templates and generator use original timing profiles and code authored for this project with AI assistance, through independent mathematical development and Resolve native testing. No third-party transition preset was copied, downloaded, reconstructed or redistributed.
+- The Fusion template syntax and tool identifiers describe the host application's interface. Resolve/Fusion itself and any proprietary binaries are not included. Native interface references: [Blackmagic Fusion 21.1 Reference Manual, transition templates](https://documents.blackmagicdesign.com/UserManuals/FusionManual.pdf#page=171).
+- Demo source generator draws two invented architectural environments from original geometry. There is no user footage, client media, identity, logo, or music in the release. The finished demonstration combines original native Resolve exports and rendered text. The system font used for rendered text is not distributed.
+- Optional demo generation uses independently installed Pillow, NumPy, and FFmpeg; no third-party dependency binaries, code, fonts, or model weights are bundled. Users obtain and use those tools under their own respective licenses.
+- The installed preset bytes match their directly generated originals exactly.
+- The project copyright holder, gremlin728959-sys, grants the MIT license for all original software source, Fusion templates, documentation and synthetic demo media in this repository. See [LICENSE](../LICENSE). No rights are claimed in independent third-party dependencies, product names or proprietary host software.

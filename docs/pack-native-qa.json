@@ -1,0 +1,255 @@
+{
+  "Installed-Glide-32-60fps": {
+    "profile": "Glide",
+    "fps": 60,
+    "frames": 240,
+    "duration": 32,
+    "range": [
+      104,
+      136
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 32,
+    "source_audio_unchanged": true,
+    "template_sha": "d27adaf01ef18debdee06b8eea33e626ade811c9c79188dfa544124ee47c54d0",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "de0de4daf3d96ab29ef9e47d8aeb0a2a2aba4b24e5ca14412df9d054b48ed87b"
+  },
+  "Installed-Snap-32-60fps": {
+    "profile": "Snap",
+    "fps": 60,
+    "frames": 240,
+    "duration": 32,
+    "range": [
+      104,
+      136
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 32,
+    "source_audio_unchanged": true,
+    "template_sha": "5cce90705b623f9c766082ebcb4a9ea4ce54fdd0f0c80d1833b68dbc018fb2e4",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "75a29058e142d6514d9ed29d9484f6ab5887a3267ab4de51f507c73ceab700e3"
+  },
+  "Installed-Lead-32-60fps": {
+    "profile": "Lead",
+    "fps": 60,
+    "frames": 240,
+    "duration": 32,
+    "range": [
+      104,
+      136
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 32,
+    "source_audio_unchanged": true,
+    "template_sha": "c7e953081ae064777f12955bb7bea51a66e98c0ec177e88c90415f45e70a9a62",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "05365e92ff67251d1d6f450abe613f2b4c9bd5d9922952a38de5168c601305de"
+  },
+  "Installed-Tail-32-60fps": {
+    "profile": "Tail",
+    "fps": 60,
+    "frames": 240,
+    "duration": 32,
+    "range": [
+      104,
+      136
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 32,
+    "source_audio_unchanged": true,
+    "template_sha": "9d843f6558b80f1cedf08b136410013b439e9723e110cfb797c9f97550387ccd",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "1e64be7ea10787efa8448a9a6b2edb783785f2cd2ccf0a1d291f1ebc49bf432d"
+  },
+  "Installed-Twin-32-60fps": {
+    "profile": "Twin",
+    "fps": 60,
+    "frames": 240,
+    "duration": 32,
+    "range": [
+      104,
+      136
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 32,
+    "source_audio_unchanged": true,
+    "template_sha": "a0bbde854a92fa45ac51de465929f9b644e842ca7077101ea7225265b1191be9",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "de779ff02c76edf35eab3517c5bca25a955c581cc1e8ac3f572879bb58736a3a"
+  },
+  "Installed-Hero-32-60fps": {
+    "profile": "Hero",
+    "fps": 60,
+    "frames": 240,
+    "duration": 32,
+    "range": [
+      104,
+      136
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 32,
+    "source_audio_unchanged": true,
+    "template_sha": "742be26e67c42d0d19d89ace1b904d3d9e7e04e88d6c7ca3a23c558c481e7045",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "d57543dd2d06d477ab3d942b0ee6c80733e281e6e028a04e9d27bf373f26b52d"
+  },
+  "Installed-Glide-20-60fps": {
+    "profile": "Glide",
+    "fps": 60,
+    "frames": 20,
+    "duration": 20,
+    "range": [
+      110,
+      130
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 20,
+    "source_audio_unchanged": true,
+    "template_sha": "d27adaf01ef18debdee06b8eea33e626ade811c9c79188dfa544124ee47c54d0",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "50ff0e9c3d4b7dc558ee69aaebce08021a90f3fa67bcb918ed4a2bcefbcff7a3"
+  },
+  "Installed-Glide-40-60fps": {
+    "profile": "Glide",
+    "fps": 60,
+    "frames": 40,
+    "duration": 40,
+    "range": [
+      100,
+      140
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 40,
+    "source_audio_unchanged": true,
+    "template_sha": "d27adaf01ef18debdee06b8eea33e626ade811c9c79188dfa544124ee47c54d0",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "1baf7ab6b36ecc6ddfb5aa8e82b6b831a7597611d34a71bfbc5694351f2373c3"
+  },
+  "Installed-Glide-48-60fps": {
+    "profile": "Glide",
+    "fps": 60,
+    "frames": 48,
+    "duration": 48,
+    "range": [
+      96,
+      144
+    ],
+    "timeline": [
+      0,
+      240
+    ],
+    "macro_controls": true,
+    "expression_frames": 48,
+    "source_audio_unchanged": true,
+    "template_sha": "d27adaf01ef18debdee06b8eea33e626ade811c9c79188dfa544124ee47c54d0",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "eff4bde6057d657b5186bd427497a4723e4638594a71feb5cee7faee2d4fcb23"
+  },
+  "Installed-Snap-20-30fps": {
+    "profile": "Snap",
+    "fps": 30,
+    "frames": 20,
+    "duration": 20,
+    "range": [
+      50,
+      70
+    ],
+    "timeline": [
+      0,
+      120
+    ],
+    "macro_controls": true,
+    "expression_frames": 20,
+    "source_audio_unchanged": true,
+    "template_sha": "5cce90705b623f9c766082ebcb4a9ea4ce54fdd0f0c80d1833b68dbc018fb2e4",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "a958d1b6305725bb9d3290bc33afc7f207032bd9d10c8417d19aa5b6c56bd531"
+  },
+  "Installed-Hero-32-30fps": {
+    "profile": "Hero",
+    "fps": 30,
+    "frames": 32,
+    "duration": 32,
+    "range": [
+      44,
+      76
+    ],
+    "timeline": [
+      0,
+      120
+    ],
+    "macro_controls": true,
+    "expression_frames": 32,
+    "source_audio_unchanged": true,
+    "template_sha": "742be26e67c42d0d19d89ace1b904d3d9e7e04e88d6c7ca3a23c558c481e7045",
+    "status": {
+      "JobStatus": "Complete",
+      "CompletionPercentage": 100
+    },
+    "sha": "d3e133b23422a3c093ee92dd6d00961f78897dc2056973a7ab6ba09059169318"
+  }
+}
